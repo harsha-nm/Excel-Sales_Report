@@ -9,12 +9,7 @@ This project presents an interactive Road Accident Analysis Dashboard developed 
 To analyze road accident data and identify key patterns related to casualty severity, vehicle involvement, road conditions, and accident trends to support data-driven decision-making.
 
 ## 📊 Dashboard Preview
-
-> Add your dashboard screenshot here:
-
-```markdown
-![Dashboard](screenshots/dashboard.png)
-```
+<img width="1313" height="551" alt="Final_Report" src="https://github.com/user-attachments/assets/967b5b1c-90a3-4695-8874-bc6202fcf9a5" />
 
 ## 🛠 Tools & Technologies
 
