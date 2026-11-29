@@ -1,105 +1,138 @@
-# 🚗 Road Accident Analysis Dashboard
+
+# 🚗 Road Accident Analysis Dashboard | Microsoft Excel
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-Dashboard-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Data Analytics](https://img.shields.io/badge/Data-Analytics-blue?style=for-the-badge)
+![Visualization](https://img.shields.io/badge/Data-Visualization-orange?style=for-the-badge)
 
 ## 📌 Project Overview
 
-This project presents an interactive Road Accident Analysis Dashboard developed using Microsoft Excel. The dashboard provides insights into accident casualties, road conditions, vehicle categories, and monthly accident trends through dynamic visualizations and KPI reporting.
+An interactive **Road Accident Analysis Dashboard** developed using Microsoft Excel to analyze accident casualties, road conditions, vehicle categories, and monthly trends.
 
-## 🎯 Objective
+The project demonstrates data cleaning, Pivot Tables, Pivot Charts, slicers, KPI reporting, and dashboard development.
 
-To analyze road accident data and identify key patterns related to casualty severity, vehicle involvement, road conditions, and accident trends to support data-driven decision-making.
+## 🎯 Business Objective
+
+Analyze road accident data to identify patterns in casualty severity, vehicle involvement, road conditions, and accident trends that can support data-driven road safety decisions.
 
 ## 📊 Dashboard Preview
-<img width="1313" height="551" alt="Final_Report" src="https://github.com/user-attachments/assets/967b5b1c-90a3-4695-8874-bc6202fcf9a5" />
 
-## 🛠 Tools & Technologies
+<img width="1313" height="551" alt="Road Accident Analysis Dashboard" src="https://github.com/user-attachments/assets/967b5b1c-90a3-4695-8874-bc6202fcf9a5" />
 
-* Microsoft Excel
-* Pivot Tables
-* Pivot Charts
-* Slicers
-* KPI Cards
-* GETPIVOTDATA Functions
-* Data Cleaning & Transformation
-* Dashboard Design
+## 📈 Key Performance Indicators
 
-## 📈 Key Metrics
+| KPI | Value |
+|---|---:|
+| Total Casualties | 255,864 |
+| Fatal Casualties | 2,319 |
+| Serious Casualties | 30,433 |
+| Slight Casualties | 223,112 |
 
-* Total Casualties: 255,864
-* Fatal Casualties: 2,319
-* Serious Casualties: 30,433
-* Slight Casualties: 223,112
+### Casualty Severity Distribution
 
-## 📋 Analysis Performed
+| Severity | Percentage |
+|---|---:|
+| Fatal | 0.91% |
+| Serious | 11.89% |
+| Slight | 87.20% |
 
-### Casualty Analysis
+*Percentages calculated from the casualty counts reported in this project.*
 
-* Fatal Casualties
-* Serious Casualties
-* Slight Casualties
+## 🛠️ Tools & Technologies
 
-### Vehicle Category Analysis
+- Microsoft Excel
+- Data Cleaning and Transformation
+- Pivot Tables and Pivot Charts
+- Interactive Slicers
+- KPI Cards
+- GETPIVOTDATA Functions
+- Dashboard Design and Visualization
 
-* Cars
-* Buses
-* Vans
-* Motorcycles
-* Agricultural Vehicles
+## 🔍 Analysis Performed
 
-### Road Type Analysis
+### 1. Casualty Severity Analysis
+Examined fatal, serious, and slight casualties to understand accident severity.
 
-* Single Carriageway
-* Dual Carriageway
-* Roundabout
-* One-Way Street
-* Slip Road
+### 2. Vehicle Category Analysis
+Analyzed casualties involving:
+- Cars
+- Buses
+- Vans
+- Motorcycles
+- Agricultural vehicles
 
-### Road Surface Analysis
+### 3. Road Type Analysis
+Compared casualties across:
+- Single carriageways
+- Dual carriageways
+- Roundabouts
+- One-way streets
+- Slip roads
 
-* Dry
-* Wet
-* Snow/Ice
+### 4. Road Surface Analysis
+Investigated accident casualties under:
+- Dry conditions
+- Wet conditions
+- Snow and ice
 
-### Location Analysis
+### 5. Location Analysis
+Compared casualties in urban and rural areas.
 
-* Urban Areas
-* Rural Areas
+### 6. Monthly Trend Analysis
+Visualized monthly casualties and current-year versus previous-year trends.
 
-### Trend Analysis
+## 💡 Key Insights
 
-* Monthly Casualty Trends
-* Current Year vs Previous Year Comparison
+**1. Slight casualties dominate the dataset**
 
-## 📂 Repository Structure
+Slight casualties represent approximately 87.20% of total casualties.
 
-```text
-Excel-Sales_Report/
-│
-├── Road_Accident_Analysis_Dashboard.xlsx
-├── README.md
-├── screenshots/
-│   └── dashboard.png
-└── report.pdf
-```
+**2. Dry road conditions account for the most casualties**
 
-## 🔍 Key Insights
+The dashboard identifies dry surfaces as the leading road-surface category by casualty count.
 
-* Slight casualties account for the majority of accident cases.
-* Most casualties occur on dry road surfaces.
-* Cars contribute to the highest number of casualties among vehicle categories.
-* Monthly trend analysis helps identify seasonal accident patterns.
+**3. Cars account for the highest casualties**
+
+Cars contribute the largest casualty count among the analyzed vehicle categories.
+
+**4. Monthly trends provide useful comparisons**
+
+Monthly visualizations help identify changes in casualty patterns across the analyzed periods.
+
+## 📊 Dashboard Capabilities
+
+- Interactive KPI reporting
+- Vehicle category comparisons
+- Casualty severity breakdowns
+- Road surface and road type analysis
+- Urban and rural comparisons
+- Monthly trend visualization
+- Slicer-based filtering
 
 ## 🚀 Skills Demonstrated
 
-* Data Analysis
-* Data Visualization
-* Dashboard Development
-* KPI Reporting
-* Business Intelligence
-* Excel Analytics
-* Problem Solving
+- Data Cleaning
+- Exploratory Data Analysis
+- Excel Dashboard Development
+- Data Visualization
+- KPI Reporting
+- Business Intelligence Fundamentals
+- Analytical Problem Solving
+
+## 📌 Project Value
+
+This project demonstrates how Microsoft Excel can transform road accident data into a visual analytical dashboard.
+
+The analysis provides a foundation for understanding casualty patterns and identifying areas for further road safety investigation.
 
 ## 👨‍💻 Author
 
-**Harsha NM**
+**Harsha N M**
 
-GitHub: https://github.com/harsha-nm
+MCA Student | Aspiring Data Analyst & Full-Stack Developer
+
+[GitHub Profile](https://github.com/harsha-nm)
+
+---
+
+⭐ If you found this project useful, consider starring the repository.
